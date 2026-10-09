@@ -42,7 +42,7 @@ Our development pipeline utilizes an optimized stack to ensure lightning-fast lo
 
 Stay synced with the network and track our runtime status across platforms:
 
-*   **GitHub Profiles:** [@benbroc](https://github.com/benkormus) (Owner) [@Julian442](https://github.com/julixn442) (Dev)
+*   **GitHub Profiles:** [@benbroc](https://github.com/benkormus) (Owner) [@Julian442](https://github.com/julixn442) (Owner/Designer)
 *   **Discord Hub:** Join our [Community Server](https://dc.gg/ben) for live updates, support, and tech chat.
 *   **Main Landing Page:** Access the Website at [netznetz.xubi.org](https://netznetz.xubi.org).
 *   **Terms of Service:** of the Page [tos](https://netznetz.xubi.org/tos).
