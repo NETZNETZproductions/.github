@@ -15,7 +15,7 @@ At **NETZNETZproductions**, we believe in building lightweight, responsive, and 
 Our portfolio covers core landing pages, game integration platforms, and interactive interfaces:
 
 ### 🌐 Core Web Interfaces
-*   **[Main Page](https://netznetz.xubi.org)**
+*   **[Main Page](https://netznetz.dev)**
     *   *The Main Gateway.* A sleek, highly optimized, and mobile-responsive link-in-bio hub and portfolio showcase. Built natively utilizing modern CSS features to deliver smooth UX and premium responsiveness.
 
 ### 🎮 Gaming & Infrastructure
@@ -44,8 +44,8 @@ Stay synced with the network and track our runtime status across platforms:
 
 *   **GitHub Profiles:** [@benbroc](https://github.com/benkormus) (Owner) [@Julian442](https://github.com/julixn442) (Owner/Designer)
 *   **Discord Hub:** Join our [Community Server](https://dc.gg/ben) for live updates, support, and tech chat.
-*   **Main Landing Page:** Access the Website at [netznetz.xubi.org](https://netznetz.xubi.org).
-*   **Terms of Service:** of the Page [tos](https://netznetz.xubi.org/tos).
+*   **Main Landing Page:** Access the Website at [netznetz.dev](https://netznetz.dev).
+*   **Terms of Service:** of the Page [tos](https://netznetz.dev/tos).
 
 ---
 <p align="center">
