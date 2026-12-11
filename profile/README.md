@@ -1,6 +1,6 @@
 # 🏢 Welcome to NETZNETZproductions
 
-Welcome to the official GitHub Organization founded by **BenKormos**. This ecosystem is a dedicated sandbox and launchpad for modern web applications, open-source architectures, automation tools, and hosting experiments. We focus on bridging clean code with cutting-edge cyber aesthetics.
+Welcome to the official GitHub Organization founded by **BenKormos**. There are things Randomly made by Ben, open-source architectures, automation tools, and hosting experiments. We focus on bridging clean code.
 
 ---
 
@@ -17,10 +17,6 @@ Our portfolio covers core landing pages, game integration platforms, and interac
 ### 🌐 Core Web Interfaces
 *   **[Main Page](https://netznetz.dev)**
     *   *The Main Gateway.* A sleek, highly optimized, and mobile-responsive link-in-bio hub and portfolio showcase. Built natively utilizing modern CSS features to deliver smooth UX and premium responsiveness.
-
-### 🎮 Gaming & Infrastructure
-*   **[Voltix Website](https://voltix.giize.com)**
-    *   *The Game Hub.* Repositories tailored for custom server environments, featuring layout engines, data parsers, and public landing pages like the legacy and ongoing `voltix-website-2.0` projects.
 
 ---
 
