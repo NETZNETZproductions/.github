@@ -29,7 +29,7 @@ Our development pipeline utilizes an optimized stack to ensure lightning-fast lo
 | **Frontend Core** | HTML5, CSS3, JavaScript (ES6+, Vanilla DOM Architecture) |
 | **Styling & Layout** | Modern CSS Grid & Flexbox, Immersive Glassmorphism, Neon FX |
 | **Assets & Tooling** | FontAwesome Vector Library, Custom Cyber-Dashboard Designs |
-| **Hosting & Ops** | GitHub Pages, Custom Web Server Architectures, CDN Delivery |
+| **Hosting & Ops** | Nginx, Custom Web Server Architectures, CDN Delivery |
 | **Automation** | GitHub Actions, Webhooks, Discord API & Bot Integrations |
 
 ---
