@@ -1,50 +1,52 @@
-# 🏢 Welcome to NETZNETZproductions
+# 🏢 NETZNETZproductions
 
-Welcome to the official GitHub Organization founded by **BenKormos**. There are things Randomly made by Ben, open-source architectures, automation tools, and hosting experiments. We focus on bridging clean code.
-
----
-
-## 🚀 Vision & Mission
-
-At **NETZNETZproductions**, we believe in building lightweight, responsive, and performance-driven digital experiences. Our focus lies on modular architectures, immersive web designs (from dashboard systems to glassmorphism interfaces), and automated infrastructures. This space serves as our centralized forge for collaborative projects, public templates, and community-driven repositories.
+GitHub organization founded by **BenKormos**. Small projects made with JS and Python: a Link-in-Bio hub, a browser, a terminal, a Linux desktop environment and Discord bots.
 
 ---
 
-## 📂 Key Repositories & Ecosystem
+## 🌐 Websites
 
-Our portfolio covers core landing pages, game integration platforms, and interactive interfaces:
-
-### 🌐 Core Web Interfaces
-*   **[Main Page](https://netznetz.dev)**
-    *   *The Main Gateway.* A sleek, highly optimized, and mobile-responsive link-in-bio hub and portfolio showcase. Built natively utilizing modern CSS features to deliver smooth UX and premium responsiveness.
-
----
-
-## 🛠️ Cyber Tech Stack & Capabilities
-
-Our development pipeline utilizes an optimized stack to ensure lightning-fast load times and high-fidelity layouts without heavy framework overhead:
-
-| Layer | Technologies & Tools |
+| Site | Description |
 | :--- | :--- |
-| **Frontend Core** | HTML5, CSS3, JavaScript (ES6+, Vanilla DOM Architecture) |
-| **Styling & Layout** | Modern CSS Grid & Flexbox, Immersive Glassmorphism, Neon FX |
-| **Assets & Tooling** | FontAwesome Vector Library, Custom Cyber-Dashboard Designs |
-| **Hosting & Ops** | Nginx, Custom Web Server Architectures, CDN Delivery |
-| **Automation** | GitHub Actions, Webhooks, Discord API & Bot Integrations |
+| **[netznetz.dev](https://netznetz.dev)** | Portal website with profiles, services and partners. Runs on Nginx/Debian. |
+| **[og.netznetz.dev](https://og.netznetz.dev)** | NetzNetz Hub: open-source Link-in-Bio hub with member profiles (Ben, Julian, Mexo). Pure HTML, CSS and JavaScript. |
+| **[Terms of Service](https://netznetz.dev/tos)** | Rules for our websites, CS2 game servers and Discord bots. |
 
 ---
 
-## 📬 System Connect & Links
+## 📂 Repositories
 
-Stay synced with the network and track our runtime status across platforms:
+| Repository | Description |
+| :--- | :--- |
+| [ogwebsite](https://github.com/NETZNETZproductions/ogwebsite) | Source code of the NetzNetz Hub (Link-in-Bio and project showcase). |
+| [voltix-website](https://github.com/NETZNETZproductions/voltix-website) | Website for the Voltix project. |
+| [netznetzbrowser](https://github.com/NETZNETZproductions/netznetzbrowser) | A browser made by NetzNetzProductions. |
+| [nnterminal](https://github.com/NETZNETZproductions/nnterminal) | NetzNetz terminal. |
+| [lumende](https://github.com/NETZNETZproductions/lumende) | A desktop environment for Linux. |
 
-*   **GitHub Profiles:** [@benbroc](https://github.com/benkormus) (Owner) [@Julian442](https://github.com/julixn442) (Owner/Designer)
-*   **Discord Hub:** Join our [Community Server](https://dc.gg/ben) for live updates, support, and tech chat.
-*   **Main Landing Page:** Access the Website at [netznetz.dev](https://netznetz.dev).
-*   **Terms of Service:** of the Page [tos](https://netznetz.dev/tos).
+---
+
+## 🤖 Services & Partners
+
+- **NetzNetz Bot:** the official Discord bot
+- **Sakura Sakura Productions:** partner project (Sakura Bot)
+- **Game servers:** CS2
+
+---
+
+## 👥 Team
+
+- [@benkormus](https://github.com/benkormus): Owner / Developer
+- [@Julixn442](https://github.com/julixn442): Developer / Designer
+
+---
+
+## 📬 Links
+
+- **Discord:** [Community Server](https://dc.gg/ben)
+- **Website:** [netznetz.dev](https://netznetz.dev)
 
 ---
 <p align="center">
-  <code>// SYSTEM STATUS: ACTIVE // DEPLOYED WITH PASSION //</code><br>
-  © 2026 NETZNETZproductions . Made by BenKormos with ❤️.
+  © 2026 NETZNETZproductions. Made by BenKormos.
 </p>
