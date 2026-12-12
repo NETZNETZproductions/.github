@@ -30,7 +30,6 @@ GitHub organization founded by **BenKormos**. Small projects made with JS and Py
 
 - **NetzNetz Bot:** the official Discord bot
 - **Sakura Sakura Productions:** partner project (Sakura Bot)
-- **Game servers:** CS2
 
 ---
 
